@@ -260,8 +260,8 @@ body::after {
     }
 
     .brand-mark {
-      width: 42px;
-      height: 50px;
+      width: 54px;
+      height: 43px;
       filter: drop-shadow(0 0 18px rgba(212, 175, 55, 0.34));
     }
 
@@ -595,9 +595,23 @@ body::after {
 
     .logo-stage {
       position: relative;
-      width: min(290px, 72vw);
+      width: min(340px, 82vw);
       margin-inline: auto;
+      background: #fff;
+      border-radius: 22px;
+      overflow: hidden;
       filter: drop-shadow(0 0 28px rgba(212, 175, 55, 0.36));
+    }
+
+    .logo-img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .brand-mark .logo-img {
+      background: #fff;
+      border-radius: 8px;
     }
 
     .wordmark {
@@ -1501,8 +1515,8 @@ body::after {
       }
 
       .brand-mark {
-        width: 36px;
-        height: 43px;
+        width: 46px;
+        height: 37px;
       }
 
       .brand-text {
@@ -1572,58 +1586,10 @@ body::after {
       }
     }
   </style>
+  <link rel="icon" type="image/svg+xml" href="logo-mark.svg">
 </head>
 
 <body>
-  <svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
-    <defs>
-      <linearGradient id="safeGold" x1="18" y1="0" x2="122" y2="170" gradientUnits="userSpaceOnUse">
-        <stop offset="0" stop-color="#fff1a3" />
-        <stop offset="0.26" stop-color="#f4d03f" />
-        <stop offset="0.58" stop-color="#d4af37" />
-        <stop offset="1" stop-color="#8d6818" />
-      </linearGradient>
-      <linearGradient id="safeSteel" x1="38" y1="38" x2="104" y2="126" gradientUnits="userSpaceOnUse">
-        <stop offset="0" stop-color="#68727d" />
-        <stop offset="0.42" stop-color="#252c33" />
-        <stop offset="1" stop-color="#11161a" />
-      </linearGradient>
-      <linearGradient id="safeEdge" x1="18" y1="8" x2="122" y2="162" gradientUnits="userSpaceOnUse">
-        <stop offset="0" stop-color="#fff2ad" />
-        <stop offset="0.42" stop-color="#d4af37" />
-        <stop offset="1" stop-color="#7d5816" />
-      </linearGradient>
-      <filter id="logoGlow" x="-35%" y="-35%" width="170%" height="170%">
-        <feGaussianBlur stdDeviation="4.5" result="blur" />
-        <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0.86 0 1 0 0 0.56 0 0 1 0 0.08 0 0 0 0.9 0" />
-        <feMerge>
-          <feMergeNode />
-          <feMergeNode in="SourceGraphic" />
-        </feMerge>
-      </filter>
-    </defs>
-    <symbol id="2kings-logo" viewBox="0 0 140 170">
-      <g filter="url(#logoGlow)">
-        <path d="M70 7L122 25.5V66.5C122 112.3 101.6 147.4 70 163C38.4 147.4 18 112.3 18 66.5V25.5L70 7Z" fill="url(#safeGold)" stroke="url(#safeEdge)" stroke-width="4" stroke-linejoin="round" />
-        <path d="M70 19.5L111 33.8V65.6C111 103.2 95.2 132.8 70 147.2C44.8 132.8 29 103.2 29 65.6V33.8L70 19.5Z" fill="#11161a" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2" />
-        <path d="M70 31L96 40.5V64.2C96 91.4 85.5 113.4 70 124.4C54.5 113.4 44 91.4 44 64.2V40.5L70 31Z" fill="url(#safeSteel)" stroke="#d4af37" stroke-width="2" />
-        <path d="M58 47H82V57H69V63H86V74H69V82H80V93H58V82H72V74H54V63H72V57H58Z" fill="url(#safeGold)" opacity="0.96" />
-        <path d="M70 31V124" stroke="#d4af37" stroke-width="2" opacity="0.62" />
-        <path d="M43 65.5C55 75.4 64.8 80.4 70 80.4C75.2 80.4 85 75.4 97 65.5" fill="none" stroke="#f4d03f" stroke-width="2" opacity="0.62" />
-        <g transform="translate(48 12)">
-          <path d="M70 0C77.7 0 84 6.3 84 14V42H56V14C56 6.3 62.3 0 70 0Z" fill="url(#safeGold)" />
-          <path d="M56 42H84V49C84 53.4 80.4 57 76 57H64C59.6 57 56 53.4 56 49V42Z" fill="#b88719" />
-          <path d="M70 57V64" stroke="#f4d03f" stroke-width="4" stroke-linecap="round" />
-          <circle cx="70" cy="67" r="3" fill="#f4d03f" />
-          <path d="M61 18H79" stroke="#fff1a7" stroke-width="3" stroke-linecap="round" opacity="0.72" />
-        </g>
-        <path d="M30 122H110L103 140C88 147 52 147 37 140L30 122Z" fill="url(#safeGold)" />
-        <path d="M30 122L22 132M110 122L118 132" fill="#b88719" />
-        <text x="70" y="137" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="8.5" font-weight="800" letter-spacing="1.1" fill="#150f00">SCHOOL SECURITY</text>
-        <path d="M31 29L53 37M109 29L87 37" stroke="#fff1a7" stroke-width="2" opacity="0.34" />
-      </g>
-    </symbol>
-  </svg>
 
   <a class="skip-link" href="#main">Skip to content</a>
 
@@ -1631,9 +1597,7 @@ body::after {
     <nav class="nav-wrap" aria-label="Primary navigation">
       <a class="brand" href="#home" aria-label="2Kings Security home">
         <span class="brand-mark" aria-hidden="true">
-          <svg class="logo-svg" viewBox="0 0 140 170" focusable="false">
-            <use href="#2kings-logo"></use>
-          </svg>
+          <img class="logo-img" src="logo-mark.svg" alt="" width="710" height="565">
         </span>
         <span class="brand-text">2Kings Security</span>
       </a>
@@ -1658,9 +1622,6 @@ body::after {
 
   <main id="main" tabindex="-1">
     <section class="hero" id="home" aria-labelledby="hero-title">
-      <svg class="hero-bg-art" viewBox="0 0 140 170" aria-hidden="true" focusable="false">
-        <use href="#2kings-logo"></use>
-      </svg>
 
       <div class="container hero-grid">
         <div class="hero-copy">
@@ -1681,13 +1642,9 @@ body::after {
         </div>
 
         <aside class="hero-card" aria-label="2Kings Security school security emblem">
-          <div class="logo-stage" aria-hidden="true">
-            <svg class="logo-svg" viewBox="0 0 140 170" focusable="false">
-              <use href="#2kings-logo"></use>
-            </svg>
+          <div class="logo-stage">
+            <img class="logo-img" src="logo.svg" alt="2Kings Security — Protecting Schools. Preserving Privacy." width="800" height="800">
           </div>
-          <div class="wordmark">2Kings Security</div>
-          <p>Advanced Campus Protection</p>
 
           <div class="live-strip" aria-label="Deployment highlights">
             <div class="live-item"><span>Hardware</span><strong>Existing cameras</strong></div>

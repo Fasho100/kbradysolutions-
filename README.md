@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" alt="2Kings Security — Protecting Schools. Preserving Privacy." width="340"></p>
+
 # 2Kings Security
 
 **Privacy-first AI school safety — behavior, not identity.**
